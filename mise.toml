@@ -7,3 +7,6 @@ run = 'uv run add_movie.py "${usage_title}"'
 
 [tasks.validate]
 run = 'uv run validate.py'
+
+[tasks.deploy]
+run = 'uv run deploy.py'
