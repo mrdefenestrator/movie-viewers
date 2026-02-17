@@ -5,7 +5,7 @@ A personal movie watchlist maintained as a TSV file.
 ## data.tsv
 
 ### Structure
-7 tab-separated columns per row:
+8 tab-separated columns per row:
 
 | Column | Description |
 |---|---|
@@ -16,15 +16,16 @@ A personal movie watchlist maintained as a TSV file.
 | Genre | Genre(s), slash-separated |
 | RT Critics | Rotten Tomatoes Tomatometer % |
 | RT Audience | Rotten Tomatoes Audience Score % |
+| Synopsis | Short plot summary (from OMDB) |
 
 ### Conventions
-- Every row must have all 7 fields, even rows with unknown data (e.g. `???` as a placeholder for an unidentified movie)
+- Every row must have all 8 fields, even rows with unknown data (e.g. `???` as a placeholder for an unidentified movie)
 - File must always end with a trailing newline
 - When adding a new movie, look up the RT scores rather than guessing
 
 ### Example row
 ```
-👀	Gone Girl	2014	David Fincher	Psychological Thriller	88%	87%
+👀	Gone Girl	2014	David Fincher	Psychological Thriller	88%	87%	The husband of a missing woman becomes the main suspect in her disappearance.
 ```
 
 ## Scripts
@@ -48,4 +49,4 @@ Fetches metadata and RT scores via the [OMDB API](https://www.omdbapi.com/) and 
 mise run validate
 ```
 
-Checks that every row has exactly 7 fields and the file ends with a trailing newline. Exit code 0 if valid, 1 if issues are found.
+Checks that every row has exactly 8 fields and the file ends with a trailing newline. Exit code 0 if valid, 1 if issues are found.

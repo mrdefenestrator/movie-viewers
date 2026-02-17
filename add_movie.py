@@ -88,8 +88,9 @@ def main():
             rt_critic = rating['Value']
 
     rt_audience = rt_audience_score(name)
+    synopsis = data.get('Plot', '')
 
-    row = f'\t{name}\t{year_out}\t{director}\t{genre}\t{rt_critic}\t{rt_audience}\n'
+    row = f'\t{name}\t{year_out}\t{director}\t{genre}\t{rt_critic}\t{rt_audience}\t{synopsis}\n'
 
     with open(DATA_FILE, 'a') as f:
         f.write(row)
@@ -99,6 +100,7 @@ def main():
     print(f'  Genre:       {genre}')
     print(f'  RT Critics:  {rt_critic or "(not found)"}')
     print(f'  RT Audience: {rt_audience or "(not found — fill in manually)"}')
+    print(f'  Synopsis:    {synopsis or "(not found)"}')
 
 
 if __name__ == '__main__':

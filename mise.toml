@@ -1,9 +1,9 @@
 [tools]
-python = "3.13"
+uv = "latest"
 
 [tasks.add]
 usage = 'arg "<title>" help="Movie title to add"'
-run = 'python3 add_movie.py "${usage_title}"'
+run = 'uv run add_movie.py "${usage_title}"'
 
 [tasks.validate]
-run = 'python3 validate.py'
+run = 'uv run validate.py'

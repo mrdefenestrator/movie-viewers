@@ -1,31 +1,32 @@
-Watched	Name	Year	Director	Genre	RT Critics	RT Audience
-👀	Primal Fear	1996	Gregory Hoblit	Legal Thriller	77%	89%
-👀	You People	2023	Kenya Barris	Comedy	39%	34%
-👀	???					
-👀	Jumanji	1995	Joe Johnston	Adventure/Fantasy	55%	63%
-👀	Labyrinth	1986	Jim Henson	Fantasy/Musical	78%	86%
-👀	Gone Girl	2014	David Fincher	Psychological Thriller	88%	87%
-👀	Ender's Game	2013	Gavin Hood	Sci-Fi	63%	65%
-👀	The Departed	2006	Martin Scorsese	Crime/Thriller	91%	94%
-	Phantom of the Opera	2004	Joel Schumacher	Musical/Drama	32%	84%
-	Romeo and Juliet	1996	Baz Luhrmann	Romance/Drama	74%	77%
-	The Boy in the Striped Pajamas	2008	Mark Herman	Historical Drama	65%	85%
-	Fight Club	1999	David Fincher	Psychological Thriller	81%	96%
-	Memento	2000	Christopher Nolan	Psychological Thriller	93%	94%
-	Gattaca	1997	Andrew Niccol	Sci-Fi/Drama	82%	87%
-	Parasite	2019	Bong Joon-ho	Thriller/Dark Comedy	99%	90%
-	The Abyss	1989	James Cameron	Sci-Fi/Adventure	75%	83%
-	Arrival	2016	Denis Villeneuve	Sci-Fi/Drama	94%	83%
-	Contact	1997	Robert Zemeckis	Sci-Fi/Drama	69%	79%
-	Interstellar	2014	Christopher Nolan	Sci-Fi/Adventure	73%	87%
-	Predator	1987	John McTiernan	Sci-Fi/Action	64%	87%
-	Prometheus	2012	Ridley Scott	Sci-Fi/Horror	73%	68%
-	Pitch Black	2000	David Twohy	Sci-Fi/Horror	58%	77%
-	Chronicles of Riddick	2004	David Twohy	Sci-Fi/Action	29%	65%
-	Layer Cake	2004	Matthew Vaughn	Crime/Thriller	81%	84%
-	The Impossible	2012	J.A. Bayona	Drama/Disaster	81%	84%
-	Schindler's List	1993	Steven Spielberg	Historical Drama	98%	97%
-	Fruitvale Station	2013	Ryan Coogler	Drama/Biography	94%	87%
-	The Painted Veil	2006	John Curran	Romance/Drama	74%	85%
-	The Game	1997	David Fincher	Thriller	77%	84%
-	The Social Network	2010	David Fincher	Drama/Biography	96%	87%
+Watched	Name	Year	Director	Genre	RT Critics	RT Audience	Synopsis
+👀	Primal Fear	1996	Gregory Hoblit	Legal Thriller	77%	89%	A high-profile murder intrigues a publicity hungry lawyer.
+👀	You People	2023	Kenya Barris	Comedy	39%	34%	Follows a new couple and their families, who find themselves examining modern love and family dynamics amidst clashing cultures, societal expectations and generational differences.
+👀	???						
+👀	Jumanji	1995	Joe Johnston	Adventure/Fantasy	55%	63%	A magic board game summons jungle perils and a missing boy.
+👀	Labyrinth	1986	Jim Henson	Fantasy/Musical	78%	86%	Teenage Sarah journeys through a maze to save her baby brother from the Goblin King.
+👀	Gone Girl	2014	David Fincher	Psychological Thriller	88%	87%	The husband of a missing woman becomes the main suspect in her disappearance.
+👀	Ender's Game	2013	Gavin Hood	Sci-Fi	63%	65%	Young Ender Wiggin is recruited by the International Military to lead the fight against the Formics, an insectoid alien race who had previously tried to invade Earth and had inflicted heavy losses on humankind.
+👀	The Departed	2006	Martin Scorsese	Crime/Thriller	91%	94%	An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.
+	Phantom of the Opera	2004	Joel Schumacher	Musical/Drama	32%	84%	A young soprano becomes the obsession of a disfigured and murderous musical genius who lives beneath the Paris Opéra House.
+	Romeo and Juliet	1996	Baz Luhrmann	Romance/Drama	74%	77%	Shakespeare's famous play is updated to the hip modern suburb of Verona still retaining its original dialogue.
+	The Boy in the Striped Pajamas	2008	Mark Herman	Historical Drama	65%	85%	Through the innocent eyes of Bruno, the eight-year-old son of the commandant at a German concentration camp, a forbidden friendship with a Jewish boy on the other side of the camp fence has startling and unexpected consequences.
+	Fight Club	1999	David Fincher	Psychological Thriller	81%	96%	An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.
+	Memento	2000	Christopher Nolan	Psychological Thriller	93%	94%	A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer.
+	Gattaca	1997	Andrew Niccol	Sci-Fi/Drama	82%	87%	Vincent, an "In-Valid," assumes the identity of a member of the genetic elite to pursue his goal of traveling into space with the Gattaca Aerospace Corporation. However, a week before his mission, a murder marks Vincent as a suspect.
+	Parasite	2019	Bong Joon-ho	Thriller/Dark Comedy	99%	90%	Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.
+	The Abyss	1989	James Cameron	Sci-Fi/Adventure	75%	83%	A civilian diving team is enlisted to search for a lost nuclear submarine and faces danger while encountering an alien aquatic species.
+	Arrival	2016	Denis Villeneuve	Sci-Fi/Drama	94%	83%	Linguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi...
+	Contact	1997	Robert Zemeckis	Sci-Fi/Drama	69%	79%	Dr. Ellie Arroway, after years of searching, finds conclusive radio proof of extraterrestrial intelligence, sending plans for a mysterious machine.
+	Interstellar	2014	Christopher Nolan	Sci-Fi/Adventure	73%	87%	When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.
+	Predator	1987	John McTiernan	Sci-Fi/Action	64%	87%	A team of commandos on a mission in a Central American jungle find themselves hunted by an extraterrestrial warrior.
+	Prometheus	2012	Ridley Scott	Sci-Fi/Horror	73%	68%	Following clues to the origin of mankind, a team finds a structure on a distant moon, but they soon realize they are not alone.
+	Pitch Black	2000	David Twohy	Sci-Fi/Horror	58%	77%	A transport ship crashes and leaves its crew stranded on a desert planet inhabited by bloodthirsty creatures that come out during an eclipse.
+	Chronicles of Riddick	2004	David Twohy	Sci-Fi/Action	29%	65%	The wanted criminal Richard Bruno Riddick arrives on a planet called Helion Prime and finds himself up against an invading empire called the Necromongers, an army that plans to convert or kill all humans in the universe.
+	Layer Cake	2004	Matthew Vaughn	Crime/Thriller	81%	84%	A successful cocaine dealer gets two tough assignments from his boss on the eve of his planned early retirement.
+	The Impossible	2012	J.A. Bayona	Drama/Disaster	81%	84%	The story of a tourist family in Thailand caught in the destruction and chaotic aftermath of the 2004 Indian Ocean tsunami.
+	Schindler's List	1993	Steven Spielberg	Historical Drama	98%	97%	In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.
+	Fruitvale Station	2013	Ryan Coogler	Drama/Biography	94%	87%	The story of Oscar Grant III, a 22-year-old Bay Area resident, who crosses paths with friends, enemies, family, and strangers on the last day of 2008.
+	The Painted Veil	2006	John Curran	Romance/Drama	74%	85%	Dr Walter gets married to the beautiful Kitty but soon finds out that she is cheating on him. Battling his way through problems, he heads to China to fight a dreaded disease spread in a small village.
+	The Game	1997	David Fincher	Thriller	77%	84%	A mysterious game invades a man's ordered existence.
+	The Social Network	2010	David Fincher	Drama/Biography	96%	87%	As Harvard student Mark Zuckerberg creates the social networking site that would become known as Facebook, he is sued by the twins who claimed he stole their idea and by the co-founder who was later squeezed out of the business.
+	Batman Begins	2005	Christopher Nolan	Action/Crime/Drama	85%	94%	After witnessing his parents' death, billionaire Bruce Wayne learns the art of fighting to confront injustice. When he returns to Gotham as Batman, he must stop a secret society that intends to destroy the city.
