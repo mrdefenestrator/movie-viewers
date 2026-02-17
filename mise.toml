@@ -1,0 +1,9 @@
+[tools]
+python = "3.13"
+
+[tasks.add]
+usage = 'arg "<title>" help="Movie title to add"'
+run = 'python3 add_movie.py "${usage_title}"'
+
+[tasks.validate]
+run = 'python3 validate.py'
