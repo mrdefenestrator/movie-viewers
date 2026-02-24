@@ -7,3 +7,14 @@ dependencies = [
     "google-api-python-client",
     "google-auth-oauthlib",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.8",
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+ignore = ["E501"]
